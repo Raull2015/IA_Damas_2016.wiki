@@ -1,7 +1,7 @@
 # REGLAS
 
 ## Tablero
-   ![Tablero](https://raw.githubusercontent.com/Raull2015/IA_Damas_2016/master/Posibles_Sit.PNG)
+   ![Tablero](https://raw.githubusercontent.com/Raull2015/IA_Damas_2016/master/Tablero.png)
 
 ### Reglas:
 Las damas es un juego para dos personas en un tablero de 64 casillas de 8 x 8 celdas. El tablero se coloca de manera que cada jugador tenga una casilla blanca en su parte inferior derecha.
