@@ -28,7 +28,7 @@ Así sería su representación gráfica:
 Serán cinco datos de salida.
 * Los primeros dos datos indican la posición de la ficha que movió.
 * Los siguientes dos datos indican hacia donde se movió la ficha.
-* El siguiente dato indica si la pieza seleccionada comió o no a una pieza enemiga.
+* El siguiente dato indica si la pieza que se movió comió o no alguna ficha del contrincante.
 
 
 
