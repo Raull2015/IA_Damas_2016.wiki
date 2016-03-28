@@ -29,7 +29,7 @@ Serán cuatro datos de salida.
 * Los primeros dos datos indican la posición de la ficha que movió.
 * Los siguientes dos datos indican hacia donde se movió la ficha.
 
-Los datos reales de salida están en el rango de [0,1]
+Los datos reales de salida están en el rango de [0,1]  
 Cada dato luego es normalizado al rango [0,8]
 
 Rangos:
@@ -44,7 +44,7 @@ Rangos:
 * [0.875 - 1.000] = 7
  
 ### Ejemplo:
-Datos reales de salida : (0.36, 0.12) , (0.48,0.37)
+Datos reales de salida : (0.360, 0.120) , (0.480,0.370)  
 Datos de salida normalizados : (2,0), (3,2)  
 Esto indicaría que la pieza que esta en la posición 2,0 se movió a la posición 3,2.
 
