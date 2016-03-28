@@ -25,16 +25,28 @@ Así sería su representación gráfica:
 ![EjemploEntrada](https://raw.githubusercontent.com/Raull2015/IA_Damas_2016/master/Imagenes/EjemploEntrada.png)
 
 # Datos de Salida:
-Serán cinco datos de salida.
+Serán cuatro datos de salida.
 * Los primeros dos datos indican la posición de la ficha que movió.
 * Los siguientes dos datos indican hacia donde se movió la ficha.
-* El siguiente dato indica si la pieza que se movió comió o no alguna ficha del contrincante.
 
+Los datos reales de salida están en el rango de [0,1]
+Cada dato luego es normalizado al rango [0,8]
 
+Rangos:
 
+* [0.000 - 0.124] = 0
+* [0.125 - 0.249] = 1
+* [0.250 - 0.374] = 2
+* [0.375 - 0.499] = 3
+* [0.500 - 0.624] = 4
+* [0.625 - 0.749] = 5
+* [0.750 - 0.874] = 6
+* [0.875 - 1.000] = 7
+ 
 ### Ejemplo:
-(2,0), (3,2), 1  
-Esto indicaría que la pieza que esta en la posición 2,0 se movió a la posición 3,2 y comió a la pieza del contrincante.
+Datos reales de salida : (0.36, 0.12) , (0.48,0.37)
+Datos de salida normalizados : (2,0), (3,2)  
+Esto indicaría que la pieza que esta en la posición 2,0 se movió a la posición 3,2.
 
 ![](https://raw.githubusercontent.com/Raull2015/IA_Damas_2016/master/Imagenes/EjemploSalida.png)
 
