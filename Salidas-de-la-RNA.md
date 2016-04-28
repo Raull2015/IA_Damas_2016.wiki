@@ -12,5 +12,3 @@ La información de la salida será representada por medio de coordenadas, que in
 
  * La posición original de la ficha que está moviendo
  * La posición final de la ficha que está moviendo
-
-En caso la ficha se mueva más de una vez debido a que esta haya comido varias fichas del contrincante, la IA también debe proporcionar la información de los movimientos intermedios
